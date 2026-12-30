@@ -4,14 +4,11 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Vanguard C4 | Command. Control. Communicate. Coordinate.</title>
-  <meta name="description" content="Vanguard C4 is the operational planning system for squadrons: SkyPilot, GI SCOUT, KEYFORGE, and NORDEN II." />
+  <meta name="description" content="Vanguard C4 is the operational planning system for squadrons: SkyPilot, GI SCOUT, KEYFORGE, and NORDEN II, with Tread Head in development." />
   <link rel="stylesheet" href="css/styles.css" />
 
 <style>
-/* v4.1 launch polish */
-.mission-card.skypilot .section-copy{transform:translateY(-120px);}
-.mission-card.scout .section-copy{transform:translateY(-120px);}
-.mission-card.scout-brief .section-copy{transform:translateY(-120px);}
+/* Vanguard C4 launch styling */
 
 .youtube-mark{
   display:inline-flex;
@@ -253,8 +250,9 @@
 </style>
 
   <link rel="stylesheet" href="assets/css/site-update.css">
+  <link rel="stylesheet" href="assets/css/update-01.css">
 </head>
-<body>
+<body class="home-page">
   <header class="site-header">
     <a class="brand" href="index.html">VANGUARD <span>C4</span></a>
     <nav>
@@ -287,7 +285,7 @@
           <a class="button primary" href="aiden/index.html">Aiden’s Fearing Gorilla</a>
           <a class="button ghost" href="#system">Explore Vanguard C4</a>
           <a class="button ghost" href="https://www.youtube.com/@KennethJohnson-w4l" target="_blank" rel="noopener">Vanguard C4 YouTube Channel</a>
-          <button id="audioToggle" class="button ghost" type="button">Enable Mission Audio</button>
+          <button id="audioToggle" class="button ghost" type="button">Play 8-second music preview</button>
         </div>
       </div>
     </section>
@@ -306,13 +304,9 @@
       <div class="section-copy">
         <p class="eyebrow">Prepare</p>
         <h2>What can we deploy?</h2>
-        <p>Know what your squadron can bring to the battle.</p>
+        <p>Know what your squadron can bring to the battle. Explore the aircraft registry, wing readiness, hangar inventory and pilot qualifications.</p>
       </div>
-      <div class="image-board skypilot-board">
-        <img class="shot large" src="images/skypilot/skypilot_globe.png" alt="SkyPilot global aircraft operations view" />
-        <img class="shot tilt-left" src="images/skypilot/skypilot_sector_map.png" alt="SkyPilot sector map" />
-        <img class="shot tilt-right" src="images/skypilot/skypilot_3d_viewer.png" alt="SkyPilot 3D aircraft viewer" />
-      </div>
+      <div class="gallery-board" data-gallery><figure class="gallery-shot featured-shot"><a class="gallery-image-link" href="images/update-01/sky-global-overview.png" data-gallery-item aria-label="Enlarge screenshot: Global aircraft inventory and operational overview."><img src="images/update-01/sky-global-overview.png" alt="Global aircraft inventory and operational overview." loading="lazy" decoding="async"></a><figcaption>Global aircraft inventory and operational overview.</figcaption></figure><details class="more-shots"><summary>View 7 more screenshots</summary><div class="thumbnail-grid"><figure class="gallery-shot"><a class="gallery-image-link" href="images/update-01/sky-wing-readiness.png" data-gallery-item aria-label="Enlarge screenshot: Wing readiness and aircraft capability analysis."><img src="images/update-01/sky-wing-readiness.png" alt="Wing readiness and aircraft capability analysis." loading="lazy" decoding="async"></a><figcaption>Wing readiness and aircraft capability analysis.</figcaption></figure><figure class="gallery-shot"><a class="gallery-image-link" href="images/update-01/sky-hangar-tree.png" data-gallery-item aria-label="Enlarge screenshot: Track aircraft collection and readiness in the hangar tree."><img src="images/update-01/sky-hangar-tree.png" alt="Track aircraft collection and readiness in the hangar tree." loading="lazy" decoding="async"></a><figcaption>Track aircraft collection and readiness in the hangar tree.</figcaption></figure><figure class="gallery-shot"><a class="gallery-image-link" href="images/update-01/sky-hangar-import.png" data-gallery-item aria-label="Enlarge screenshot: Review assisted hangar import results before accepting them."><img src="images/update-01/sky-hangar-import.png" alt="Review assisted hangar import results before accepting them." loading="lazy" decoding="async"></a><figcaption>Review assisted hangar import results before accepting them.</figcaption></figure><figure class="gallery-shot"><a class="gallery-image-link" href="images/update-01/sky-region-map.png" data-gallery-item aria-label="Enlarge screenshot: Explore the regional aircraft registry."><img src="images/update-01/sky-region-map.png" alt="Explore the regional aircraft registry." loading="lazy" decoding="async"></a><figcaption>Explore the regional aircraft registry.</figcaption></figure><figure class="gallery-shot"><a class="gallery-image-link" href="images/update-01/sky-aircraft-overview.png" data-gallery-item aria-label="Enlarge screenshot: Explore aircraft characteristics and readiness."><img src="images/update-01/sky-aircraft-overview.png" alt="Explore aircraft characteristics and readiness." loading="lazy" decoding="async"></a><figcaption>Explore aircraft characteristics and readiness.</figcaption></figure><figure class="gallery-shot"><a class="gallery-image-link" href="images/update-01/sky-3d-aircraft.png" data-gallery-item aria-label="Enlarge screenshot: Inspect aircraft in the interactive 3D viewer."><img src="images/update-01/sky-3d-aircraft.png" alt="Inspect aircraft in the interactive 3D viewer." loading="lazy" decoding="async"></a><figcaption>Inspect aircraft in the interactive 3D viewer.</figcaption></figure><figure class="gallery-shot"><a class="gallery-image-link" href="images/update-01/sky-kneeboard.png" data-gallery-item aria-label="Enlarge screenshot: Review individual aircraft readiness and pilot qualifications."><img src="images/update-01/sky-kneeboard.png" alt="Review individual aircraft readiness and pilot qualifications." loading="lazy" decoding="async"></a><figcaption>Review individual aircraft readiness and pilot qualifications.</figcaption></figure></div></details></div>
     </section>
 
     <section class="scene mission-card scout">
@@ -349,69 +343,91 @@
       <div class="section-copy">
         <p class="eyebrow">Build the Strike</p>
         <h2>How do I prepare my aircraft?</h2>
-        <p>NORDEN II turns the assigned mission into a planned strike package.</p>
+        <p>NORDEN II 4.1 brings together a suite of tools for virtual mission planning, from aircraft selection through loadout evaluation, briefing and SEAD planning.</p>
       </div>
-      <div class="image-board norden-hub-board">
-        <img class="shot large" src="images/norden/norden_hub.png" alt="NORDEN II module hub" />
-      </div>
+      <div class="gallery-board" data-gallery><figure class="gallery-shot featured-shot"><a class="gallery-image-link" href="images/update-01/norden-module-hub.png" data-gallery-item aria-label="Enlarge screenshot: The complete NORDEN II 4.1 mission planning suite."><img src="images/update-01/norden-module-hub.png" alt="The complete NORDEN II 4.1 mission planning suite." loading="lazy" decoding="async"></a><figcaption>The complete NORDEN II 4.1 mission planning suite.</figcaption></figure></div>
     </section>
 
-    <section class="scene feature-pair">
+    <section class="scene feature-pair updated-feature">
       <div class="section-copy compact">
-        <p class="eyebrow">Loadout Manager</p>
-        <h2>What weapons should I carry?</h2>
-        <p>Match aircraft, stores, stations, and mission fit before launch.</p>
+        <p class="eyebrow">Combat Power Board (CPB)</p>
+        <h2>Choose your wing aircraft.</h2>
+        <p>Compare aircraft capabilities and select the aircraft that will comprise your mission wing.</p>
       </div>
-      <img class="feature-shot" src="images/norden/loadout_manager.png" alt="NORDEN II Loadout Manager" />
+      <div class="gallery-board" data-gallery><figure class="gallery-shot featured-shot"><a class="gallery-image-link" href="images/update-01/norden-combat-power-board.png" data-gallery-item aria-label="Enlarge screenshot: Compare aircraft capabilities and select the aircraft that will comprise your mission wing."><img src="images/update-01/norden-combat-power-board.png" alt="Compare aircraft capabilities and select the aircraft that will comprise your mission wing." loading="lazy" decoding="async"></a><figcaption>Compare aircraft capabilities and select the aircraft that will comprise your mission wing.</figcaption></figure></div>
     </section>
-
-    <section class="scene feature-pair reversed">
+    <section class="scene feature-pair updated-feature reversed">
       <div class="section-copy compact">
-        <p class="eyebrow">Strike Planning Console</p>
-        <h2>Will this loadout accomplish the mission?</h2>
-        <p>Evaluate effects, survivability, standoff, precision, and mission suitability.</p>
+        <p class="eyebrow">WEST</p>
+        <h2>Evaluate your wing.</h2>
+        <p>Evaluate your wing against mission requirements and identify suitable aircraft and weapon combinations.</p>
       </div>
-      <img class="feature-shot" src="images/norden/strike_package_console.png" alt="NORDEN II Strike Package Console" />
+      <div class="gallery-board" data-gallery><figure class="gallery-shot featured-shot"><a class="gallery-image-link" href="images/update-01/norden-west.png" data-gallery-item aria-label="Enlarge screenshot: Evaluate your wing against mission requirements and identify suitable aircraft and weapon combinations."><img src="images/update-01/norden-west.png" alt="Evaluate your wing against mission requirements and identify suitable aircraft and weapon combinations." loading="lazy" decoding="async"></a><figcaption>Evaluate your wing against mission requirements and identify suitable aircraft and weapon combinations.</figcaption></figure></div>
     </section>
-
-    <section class="scene feature-pair">
+    <section class="scene feature-pair updated-feature">
+      <div class="section-copy compact">
+        <p class="eyebrow">Joint Integrated Target List (JITL)</p>
+        <h2>Define the mission.</h2>
+        <p>Assign in-game mission objectives, establish priorities and develop individual aircraft loadout requirements.</p>
+      </div>
+      <div class="gallery-board" data-gallery><figure class="gallery-shot featured-shot"><a class="gallery-image-link" href="images/update-01/norden-jitl-objectives.png" data-gallery-item aria-label="Enlarge screenshot: Assign in-game mission objectives, establish priorities and develop individual aircraft loadout requirements."><img src="images/update-01/norden-jitl-objectives.png" alt="Assign in-game mission objectives, establish priorities and develop individual aircraft loadout requirements." loading="lazy" decoding="async"></a><figcaption>Assign in-game mission objectives, establish priorities and develop individual aircraft loadout requirements.</figcaption></figure><details class="more-shots"><summary>View 1 more screenshot</summary><div class="thumbnail-grid"><figure class="gallery-shot"><a class="gallery-image-link" href="images/update-01/norden-jitl-allocation.png" data-gallery-item aria-label="Enlarge screenshot: Review the proposed in-game weapon allocations and station configuration."><img src="images/update-01/norden-jitl-allocation.png" alt="Review the proposed in-game weapon allocations and station configuration." loading="lazy" decoding="async"></a><figcaption>Review the proposed in-game weapon allocations and station configuration.</figcaption></figure></div></details></div>
+    </section>
+    <section class="scene feature-pair updated-feature reversed">
+      <div class="section-copy compact">
+        <p class="eyebrow">Loadout Manager (LM)</p>
+        <h2>Configure your aircraft.</h2>
+        <p>Configure aircraft weapon stations and hardpoints with compatible ordnance. Use the Ballistics Computer to compare weapon alternatives.</p>
+      </div>
+      <div class="gallery-board" data-gallery><figure class="gallery-shot featured-shot"><a class="gallery-image-link" href="images/update-01/norden-loadout-manager.png" data-gallery-item aria-label="Enlarge screenshot: Configure aircraft weapon stations and hardpoints with compatible ordnance."><img src="images/update-01/norden-loadout-manager.png" alt="Configure aircraft weapon stations and hardpoints with compatible ordnance." loading="lazy" decoding="async"></a><figcaption>Configure aircraft weapon stations and hardpoints with compatible ordnance.</figcaption></figure></div>
+    </section>
+    <section class="scene feature-pair updated-feature">
       <div class="section-copy compact">
         <p class="eyebrow">Ballistics Computer</p>
-        <h2>How will the weapon perform?</h2>
-        <p>Compare trajectories, time of flight, impact speed, and intercept results.</p>
+        <h2>Compare weapon performance.</h2>
+        <p>Compare compatible weapon systems and their modeled performance to support informed loadout selection. This tool is available throughout the planning process.</p>
       </div>
-      <img class="feature-shot" src="images/norden/ballistics_computer.png" alt="NORDEN II Ballistics Computer" />
+      <div class="gallery-board" data-gallery><figure class="gallery-shot featured-shot"><a class="gallery-image-link" href="images/update-01/norden-ballistics-computer.png" data-gallery-item aria-label="Enlarge screenshot: Compare compatible weapon systems and their modeled performance to support informed loadout selection."><img src="images/update-01/norden-ballistics-computer.png" alt="Compare compatible weapon systems and their modeled performance to support informed loadout selection." loading="lazy" decoding="async"></a><figcaption>Compare compatible weapon systems and their modeled performance to support informed loadout selection.</figcaption></figure></div>
     </section>
-
-    <section class="scene feature-pair reversed">
+    <section class="scene feature-pair updated-feature reversed">
       <div class="section-copy compact">
-        <p class="eyebrow">Mission Analysis & Charting</p>
-        <h2>What happens when I attack?</h2>
-        <p>Preview release, impact, and recovery before the aircraft leaves the runway.</p>
+        <p class="eyebrow">Strike Planning Console (SPC)</p>
+        <h2>Will this loadout accomplish the mission?</h2>
+        <p>Evaluate the aircraft loadout against mission requirements, delivery profiles, environmental conditions and planning limitations.</p>
       </div>
-      <img class="feature-shot" src="images/norden/mac.png" alt="NORDEN II Mission Analysis and Charting" />
+      <div class="gallery-board" data-gallery><figure class="gallery-shot featured-shot"><a class="gallery-image-link" href="images/update-01/norden-spc-evaluation.png" data-gallery-item aria-label="Enlarge screenshot: Evaluate the aircraft loadout against mission requirements, delivery profiles, environmental conditions and planning limitations."><img src="images/update-01/norden-spc-evaluation.png" alt="Evaluate the aircraft loadout against mission requirements, delivery profiles, environmental conditions and planning limitations." loading="lazy" decoding="async"></a><figcaption>Evaluate the aircraft loadout against mission requirements, delivery profiles, environmental conditions and planning limitations.</figcaption></figure><details class="more-shots"><summary>View 3 more screenshots</summary><div class="thumbnail-grid"><figure class="gallery-shot"><a class="gallery-image-link" href="images/update-01/norden-spc-profile.png" data-gallery-item aria-label="Enlarge screenshot: Review the modeled release profile and operator assumptions."><img src="images/update-01/norden-spc-profile.png" alt="Review the modeled release profile and operator assumptions." loading="lazy" decoding="async"></a><figcaption>Review the modeled release profile and operator assumptions.</figcaption></figure><figure class="gallery-shot"><a class="gallery-image-link" href="images/update-01/norden-spc-learning.png" data-gallery-item aria-label="Enlarge screenshot: Explore integrated learning opportunities and in-game delivery concepts."><img src="images/update-01/norden-spc-learning.png" alt="Explore integrated learning opportunities and in-game delivery concepts." loading="lazy" decoding="async"></a><figcaption>Explore integrated learning opportunities and in-game delivery concepts.</figcaption></figure><figure class="gallery-shot"><a class="gallery-image-link" href="images/update-01/norden-spc-acceptance.png" data-gallery-item aria-label="Enlarge screenshot: Review mission fit, advisories and acceptance checks."><img src="images/update-01/norden-spc-acceptance.png" alt="Review mission fit, advisories and acceptance checks." loading="lazy" decoding="async"></a><figcaption>Review mission fit, advisories and acceptance checks.</figcaption></figure></div></details></div>
     </section>
-
-    <section class="scene feature-pair">
+    <section class="scene feature-pair updated-feature">
+      <div class="section-copy compact">
+        <p class="eyebrow">Mission Analysis &amp; Charting (MAC)</p>
+        <h2>Visualize your mission.</h2>
+        <p>Visualize modeled weapon performance and effects, review the simulated mission profile and generate a printable mission kneeboard.</p>
+      </div>
+      <div class="gallery-board" data-gallery><figure class="gallery-shot featured-shot"><a class="gallery-image-link" href="images/update-01/norden-mac-trajectory.png" data-gallery-item aria-label="Enlarge screenshot: Visualize modeled weapon performance and effects, and review the simulated mission profile."><img src="images/update-01/norden-mac-trajectory.png" alt="Visualize modeled weapon performance and effects, and review the simulated mission profile." loading="lazy" decoding="async"></a><figcaption>Visualize modeled weapon performance and effects, and review the simulated mission profile.</figcaption></figure><details class="more-shots"><summary>View 2 more screenshots</summary><div class="thumbnail-grid"><figure class="gallery-shot"><a class="gallery-image-link" href="images/update-01/norden-mac-effects.png" data-gallery-item aria-label="Enlarge screenshot: Review modeled in-game effects and dispersion visualization."><img src="images/update-01/norden-mac-effects.png" alt="Review modeled in-game effects and dispersion visualization." loading="lazy" decoding="async"></a><figcaption>Review modeled in-game effects and dispersion visualization.</figcaption></figure><figure class="gallery-shot"><a class="gallery-image-link" href="images/update-01/norden-mission-kneeboard.png" data-gallery-item aria-label="Enlarge screenshot: Generate a printable mission kneeboard for the accepted in-game plan."><img src="images/update-01/norden-mission-kneeboard.png" alt="Generate a printable mission kneeboard for the accepted in-game plan." loading="lazy" decoding="async"></a><figcaption>Generate a printable mission kneeboard for the accepted in-game plan.</figcaption></figure></div></details></div>
+    </section>
+    <section class="scene feature-pair updated-feature reversed">
       <div class="section-copy compact">
         <p class="eyebrow">3D Sandbox</p>
-        <h2>Can I visualize the release?</h2>
-        <p>Explore the attack path in three-dimensional tactical space.</p>
+        <h2>Explore the simulated flight path.</h2>
+        <p>Explore simulated flight paths, weapon trajectories and flight telemetry in an interactive 3D environment.</p>
       </div>
-      <img class="feature-shot" src="images/norden/three_d_sandbox.png" alt="NORDEN II 3D Sandbox" />
+      <div class="gallery-board" data-gallery><figure class="gallery-shot featured-shot"><a class="gallery-image-link" href="images/update-01/norden-3d-sandbox.png" data-gallery-item aria-label="Enlarge screenshot: Explore simulated flight paths, weapon trajectories and flight telemetry in an interactive 3D environment."><img src="images/update-01/norden-3d-sandbox.png" alt="Explore simulated flight paths, weapon trajectories and flight telemetry in an interactive 3D environment." loading="lazy" decoding="async"></a><figcaption>Explore simulated flight paths, weapon trajectories and flight telemetry in an interactive 3D environment.</figcaption></figure><details class="more-shots"><summary>View 3 more screenshots</summary><div class="thumbnail-grid"><figure class="gallery-shot"><a class="gallery-image-link" href="images/update-01/norden-sandbox-flight.png" data-gallery-item aria-label="Enlarge screenshot: Inspect a simulated weapon flight path."><img src="images/update-01/norden-sandbox-flight.png" alt="Inspect a simulated weapon flight path." loading="lazy" decoding="async"></a><figcaption>Inspect a simulated weapon flight path.</figcaption></figure><figure class="gallery-shot"><a class="gallery-image-link" href="images/update-01/norden-sandbox-distances.png" data-gallery-item aria-label="Enlarge screenshot: Explore the distance readouts and simulation geometry."><img src="images/update-01/norden-sandbox-distances.png" alt="Explore the distance readouts and simulation geometry." loading="lazy" decoding="async"></a><figcaption>Explore the distance readouts and simulation geometry.</figcaption></figure><figure class="gallery-shot"><a class="gallery-image-link" href="images/update-01/norden-sandbox-telemetry.png" data-gallery-item aria-label="Enlarge screenshot: Review the linked trajectory and flight telemetry."><img src="images/update-01/norden-sandbox-telemetry.png" alt="Review the linked trajectory and flight telemetry." loading="lazy" decoding="async"></a><figcaption>Review the linked trajectory and flight telemetry.</figcaption></figure></div></details></div>
     </section>
-
-    <section class="scene arm-feature">
-      <div class="section-copy centered">
-        <p class="eyebrow">Engagement Geometry</p>
-        <h2>Can I safely prosecute this target?</h2>
-        <p class="gold-line">Premier SEAD planning capability.</p>
-        <p>Analyze emitter detection, missile reach, and safe launch corridors before committing to the attack.</p>
+    <section class="scene feature-pair updated-feature">
+      <div class="section-copy compact">
+        <p class="eyebrow">Wild Weasel — SEAD planning</p>
+        <h2>Plan the virtual SEAD sortie.</h2>
+        <p>Dedicated SEAD mission planning for War Thunder virtual squadrons.</p>
       </div>
-      <img class="arm-close" src="images/norden/engagement_geometry_closeup.png" alt="NORDEN II Engagement Geometry safe launch corridor" />
-      <img class="arm-full" src="images/norden/arm_planner_full.png" alt="NORDEN II ARM Planner full screen" />
+      <div class="gallery-board" data-gallery><figure class="gallery-shot featured-shot"><a class="gallery-image-link" href="images/update-01/norden-wild-weasel.png" data-gallery-item aria-label="Enlarge screenshot: Dedicated SEAD mission planning for War Thunder virtual squadrons."><img src="images/update-01/norden-wild-weasel.png" alt="Dedicated SEAD mission planning for War Thunder virtual squadrons." loading="lazy" decoding="async"></a><figcaption>Dedicated SEAD mission planning for War Thunder virtual squadrons.</figcaption></figure></div>
     </section>
-
+    <section class="scene feature-pair updated-feature reversed">
+      <div class="section-copy compact">
+        <p class="eyebrow">TACSAND</p>
+        <h2>Share the mission commander’s intent.</h2>
+        <p>Transform the mission commander’s intent into a shared visual plan, allowing participating squadron members to understand their individual assignments and the coordinated in-game SEAD mission. Map symbols are operator-created for simulation.</p>
+      </div>
+      <div class="gallery-board" data-gallery><figure class="gallery-shot featured-shot"><a class="gallery-image-link" href="images/update-01/norden-tacsand.png" data-gallery-item aria-label="Enlarge screenshot: Transform the mission commander’s intent into a shared visual plan with operator-created symbols, assignments and coordination for the simulated sortie."><img src="images/update-01/norden-tacsand.png" alt="Transform the mission commander’s intent into a shared visual plan with operator-created symbols, assignments and coordination for the simulated sortie." loading="lazy" decoding="async"></a><figcaption>Transform the mission commander’s intent into a shared visual plan with operator-created symbols, assignments and coordination for the simulated sortie.</figcaption></figure></div>
+    </section>
     <section class="scene mission-card scout-brief">
       <div class="chapter-panel"><img src="images/panels/Scout_PANEL_POWERED_UP.png" alt="GI SCOUT panel" /></div>
       <div class="section-copy">
@@ -435,6 +451,14 @@
       </div>
     </section>
 
+    <section class="scene feature-pair updated-feature" id="tread-head">
+      <div class="section-copy compact">
+        <p class="eyebrow">Tread Head — In development</p>
+        <h2>Advanced ground-vehicle ballistics.</h2>
+        <p>An upcoming War Thunder ground combat companion application featuring vehicle comparison, regiment readiness management and advanced simulated ballistics visualization and analysis.</p>
+      </div>
+      <div class="gallery-board" data-gallery><figure class="gallery-shot featured-shot"><a class="gallery-image-link" href="images/update-01/treadhead-ballistics.png" data-gallery-item aria-label="Enlarge screenshot: Fire Mission Preview — advanced in-game ballistics visualization and comparison."><img src="images/update-01/treadhead-ballistics.png" alt="Fire Mission Preview — advanced in-game ballistics visualization and comparison." loading="lazy" decoding="async"></a><figcaption>Fire Mission Preview — advanced in-game ballistics visualization and comparison.</figcaption></figure><details class="more-shots"><summary>View 2 more screenshots</summary><div class="thumbnail-grid"><figure class="gallery-shot"><a class="gallery-image-link" href="images/update-01/treadhead-ready-line.png" data-gallery-item aria-label="Enlarge screenshot: Ready Line — compare ground vehicle capabilities."><img src="images/update-01/treadhead-ready-line.png" alt="Ready Line — compare ground vehicle capabilities." loading="lazy" decoding="async"></a><figcaption>Ready Line — compare ground vehicle capabilities.</figcaption></figure><figure class="gallery-shot"><a class="gallery-image-link" href="images/update-01/treadhead-regiment-readiness.png" data-gallery-item aria-label="Enlarge screenshot: Regiment Readiness — review vehicle collection and readiness."><img src="images/update-01/treadhead-regiment-readiness.png" alt="Regiment Readiness — review vehicle collection and readiness." loading="lazy" decoding="async"></a><figcaption>Regiment Readiness — review vehicle collection and readiness.</figcaption></figure></div></details></div>
+    </section>
     <section class="scene why-vanguard">
       <div class="section-copy centered">
         <p class="eyebrow">Why Vanguard C4?</p>
@@ -466,13 +490,9 @@
              style="font-size:1.35rem; padding:20px 34px; min-width:300px;">
             ▶ Watch All Videos on YouTube
           </a>
-          <a class="button ghost" href="https://buymeacoffee.com/vanguardc4" target="_blank" rel="noopener"
-             style="font-size:1.35rem; padding:20px 34px; min-width:300px;">
-            ☕ Buy Me a Coffee
-          </a>
         </div>
         <p style="margin-top:20px; font-size:1rem;">
-          Vanguard C4 launches Friday, July 31 at 1200 Pacific.
+          See the Downloads section for current availability.
         </p>
       </div>
     </section>
@@ -491,24 +511,51 @@
         <div class="download-intro">
           <p class="eyebrow">Vanguard C4 Applications</p>
           <h2>Development is underway.</h2>
-          <p>SkyPilot, NORDEN II, S.C.O.U.T., and the 3D Local Server are under construction. The aircraft and weapon model libraries below remain available.</p>
+          <p>New releases of SkyPilot, NORDEN II and GI SCOUT are under development. Tread Head is an upcoming application. The available 3D support resources are listed below.</p><a class="button ghost" href="#download-guide">How to download from GitHub ↓</a>
         </div>
         <div class="download-grid">
           <article class="download-card status-card"><p class="eyebrow">Aircraft & Force Planning</p><h3>SkyPilot</h3><p>Aircraft, squadron capabilities, readiness, and mission preparation.</p><span class="under-construction">Under construction</span></article>
           <article class="download-card status-card"><p class="eyebrow">Strike & Loadout Planning</p><h3>NORDEN II</h3><p>Aircraft loadouts, weapon analysis, strike planning, and engagement geometry.</p><span class="under-construction">Under construction</span></article>
           <article class="download-card status-card"><p class="eyebrow">Squadron Command</p><h3>S.C.O.U.T.</h3><p>Squadron readiness, coordination, scheduling, and mission briefings.</p><span class="under-construction">Under construction</span></article>
-          <article class="download-card status-card"><p class="eyebrow">Shared 3D Support</p><h3>3D Local Server</h3><p>The shared local model library used by SkyPilot and NORDEN II.</p><span class="under-construction">Under construction</span></article>
+          <article class="download-card status-card"><p class="eyebrow">Ground Forces</p><h3>Tread Head</h3><p>Ground vehicle readiness, comparison and advanced ballistics analysis.</p><span class="under-construction">In development</span></article>
         </div>
         <div class="squadron-callout">
           <p class="eyebrow">For Organized Virtual Squadrons</p><h3>KEYFORGE</h3><p>Secure synchronization for virtual-squadron operations. Contact Ken Johnson for squadron inquiries.</p>
-          <div class="support-actions" style="justify-content:center;"><a class="button ghost" href="https://github.com/KJumpmaster/KEYFORGE/releases/latest" target="_blank" rel="noopener">Latest KEYFORGE Release</a><a class="button primary" href="mailto:JumpinKJ@gmail.com?subject=Vanguard%20C4%20Squadron%20Inquiry">Contact Ken Johnson</a></div>
+          <div class="support-actions" style="justify-content:center;"><a class="button ghost" href="https://github.com/KJumpmaster/KEYFORGE" target="_blank" rel="noopener">KEYFORGE information</a><a class="button primary" href="mailto:JumpinKJ@gmail.com?subject=Vanguard%20C4%20Squadron%20Inquiry">Contact Ken Johnson</a></div>
         </div>
-        <div class="asset-heading"><p class="eyebrow">Available 3D Model Libraries</p><h2>Aircraft & Weapon Models</h2><p>Both GLB model libraries remain linked and available.</p></div>
+        <div class="asset-heading"><p class="eyebrow">Available 3D Model Libraries</p><h2>Vanguard 3D Model Server &amp; Libraries</h2><p>Download the local model server and the available aircraft and weapon model packs.</p></div>
         <div class="asset-grid model-grid">
+          <article class="asset-card server-card"><h3>Vanguard 3D Model Server</h3><p>Install the local utility that serves the aircraft and weapon model libraries to compatible Vanguard C4 applications.</p><a class="button ghost" href="https://github.com/KJumpmaster/3D_Local_Server/releases/latest" target="_blank" rel="noopener">Open 3D Model Server release ↗</a><div class="gallery-board" data-gallery><figure class="gallery-shot featured-shot"><a class="gallery-image-link" href="images/update-01/vanguard-3d-model-server.png" data-gallery-item aria-label="Enlarge screenshot: Centralized local access to the aircraft and weapon model libraries for compatible Vanguard C4 applications."><img src="images/update-01/vanguard-3d-model-server.png" alt="Centralized local access to the aircraft and weapon model libraries for compatible Vanguard C4 applications." loading="lazy" decoding="async"></a><figcaption>Centralized local access to the aircraft and weapon model libraries for compatible Vanguard C4 applications.</figcaption></figure></div></article>
           <article class="asset-card"><h3>Aircraft Model Packs</h3><p>Open the aircraft-model release containing the available aircraft ZIP packages.</p><a class="button ghost" href="https://github.com/KJumpmaster/Vanguard-C4-Aircraft-Assets/releases/latest" target="_blank" rel="noopener">Open Aircraft Model Library ↗</a></article>
           <article class="asset-card"><h3>Weapon Model Pack</h3><p>Open the ordnance-model release for compatible weapons and stores.</p><a class="button ghost" href="https://github.com/KJumpmaster/Weapon-Asset-Library-v1.0.0/releases/latest" target="_blank" rel="noopener">Open Weapon Model Library ↗</a></article>
         </div>
         <div class="asset-notice"><strong>Protected 3D Assets — Not Open Source</strong><p>The aircraft and weapon model files are proprietary and are provided solely for use with official copies of NORDEN II, SkyPilot, and related Vanguard C4 applications. Please share the official Vanguard C4 download page instead of redistributing the files.</p></div>
+        <div class="support-zone">
+          <div class="support-copy">
+            <p class="eyebrow">Support the 3D model artwork</p>
+            <h3>Support the independent 3D model libraries.</h3>
+            <p>Contributions are entirely optional and support independently created 3D aircraft and weapon model artwork only. Donations do not unlock software features or downloads.</p>
+            <div class="support-actions">
+              <a class="button coffee-button" href="https://buymeacoffee.com/vanguardc4" target="_blank" rel="noopener">☕ Buy Me a Coffee</a>
+              <a class="button paypal-button" href="https://www.paypal.com/qrcodes/managed/90c6eb90-9fac-4f3c-bb68-3d798b459147?utm_source=payandgetpaid" target="_blank" rel="noopener"><span class="paypal-mark" aria-hidden="true">P</span> PayPal</a>
+            </div>
+          </div>
+        </div>
+
+
+        <section id="download-guide" class="download-guide" aria-labelledby="download-guide-title">
+          <p class="eyebrow">Installation help</p>
+          <h2 id="download-guide-title">How to download from GitHub</h2>
+          <p>Use the release link on this website in your preferred browser (Chrome, Opera, Edge, Firefox or another compatible browser). The 3D Model Server is shown as an example; filenames and versions change as updates are released.</p>
+          <ol class="guide-steps">
+            <li><strong>Open the release.</strong><p>Click the product’s release button. Look for the release title and the <b>Latest</b> label.</p><a href="https://github.com/KJumpmaster/3D_Local_Server/releases/latest" target="_blank" rel="noopener">Open the example release ↗</a></li>
+            <li><strong>Read the information.</strong><p>Review the release notes, check the version and read the <a href="terms.html">Terms of Service</a> and any asset license.</p></li>
+            <li><strong>Find Assets.</strong><p>Scroll to the <b>Assets</b> heading. If the list is closed, click the heading to expand it.</p></li>
+            <li><strong>Click the actual download file.</strong><p>For a Windows application select the named <b>.exe</b> installer; for a model pack select its named <b>.zip</b> file or all required parts. Do not select GitHub’s automatically generated “Source code” files.</p></li>
+          </ol>
+          <figure class="release-example"><a href="images/update-01/github-release-example.jpg" target="_blank" rel="noopener"><img src="images/update-01/github-release-example.jpg" alt="Actual GitHub release page showing the Latest badge, Assets list, named installer, and automatically generated Source code archives" loading="lazy"></a><figcaption>Actual public GitHub release: Vanguard 3D Model Server 1.1.3. The blue named installer is the file to click. The two Source code entries are not the installer.</figcaption></figure>
+          <p class="guide-tip">After the download completes, open your browser’s Downloads list or your Windows Downloads folder. On most Windows browsers, Ctrl+J opens the Downloads list. Follow the product's installation instructions; do not bypass security warnings.</p>
+        </section>
         <div class="youtube-band">
           <div class="youtube-mark" aria-label="YouTube videos"><span class="youtube-play">▶</span><span>YouTube</span></div>
           <p class="eyebrow">Installation, Demonstrations & Training</p>
@@ -517,18 +564,6 @@
           <a class="button primary" href="https://www.youtube.com/@KennethJohnson-w4l" target="_blank" rel="noopener">
             ▶ Watch Demonstration & Training Videos
           </a>
-        </div>
-
-        <div class="support-zone">
-          <div class="support-copy">
-            <p class="eyebrow">Support Vanguard C4</p>
-            <h3>Help keep the free tools and model libraries moving forward.</h3>
-            <p>SkyPilot, NORDEN II, and the 3D aircraft and ordnance libraries are free. Support is completely optional and helps fund continued development and new assets.</p>
-            <div class="support-actions">
-              <a class="button coffee-button" href="https://buymeacoffee.com/vanguardc4" target="_blank" rel="noopener">☕ Buy Me a Coffee</a>
-              <a class="button paypal-button" href="https://www.paypal.com/qrcodes/managed/90c6eb90-9fac-4f3c-bb68-3d798b459147?utm_source=payandgetpaid" target="_blank" rel="noopener">Support with PayPal</a>
-            </div>
-          </div>
         </div>
 
         <div class="final-links">
@@ -553,13 +588,15 @@
       <a href="support.html">Mission Support</a>
       <a href="privacy.html">Privacy Policy</a>
       <a href="terms.html">Terms of Service</a>
-      <a href="https://buymeacoffee.com/vanguardc4" target="_blank" rel="noopener">Buy Me a Coffee</a>
-      <a href="https://www.paypal.com/qrcodes/managed/90c6eb90-9fac-4f3c-bb68-3d798b459147?utm_source=payandgetpaid" target="_blank" rel="noopener">PayPal</a>
     </nav>
     <span>© 2026 Vanguard C4</span>
   </footer>
 
-  <audio id="missionAudio" src="audio/wonder.mp3" loop></audio>
+  <audio id="missionAudio" src="audio/wonder.mp3" preload="metadata"></audio>
+  <dialog id="screenshotViewer" class="screenshot-viewer" aria-label="Screenshot viewer">
+    <div class="viewer-toolbar"><button class="viewer-control" type="button" data-viewer-prev aria-label="Previous screenshot">← Previous</button><span data-viewer-count aria-live="polite"></span><button class="viewer-control" type="button" data-viewer-next aria-label="Next screenshot">Next →</button><button class="viewer-control viewer-close" type="button" data-viewer-close aria-label="Close screenshot">✕ Close</button></div>
+    <figure><img alt="" data-viewer-image><figcaption data-viewer-caption></figcaption></figure>
+  </dialog>
   <script src="js/main.js"></script>
 </body>
 </html>
